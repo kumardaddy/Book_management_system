@@ -1,0 +1,27 @@
+FIRST RUN THIS_
+
+INSERT INTO users (id, name, email, password, created_at, updated_at)
+VALUES (1, 'Admin', 'admin@example.com', 'password', NOW(), NOW());
+
+
+SECOND RUN THIS_
+
+INSERT INTO `books`
+(`title`, `author`, `isbn`, `description`, `price`, `quantity`, `genre`, `condition`, `cover_image`, `user_id`, `status`, `created_at`, `updated_at`)
+VALUES
+('The Great Gatsby', 'F. Scott Fitzgerald', '9780743273565', 'A tragic story of Jay Gatsby and his unrequited love for Daisy Buchanan.', 299.99, 5, 'Classic', 'new', 'book_covers/The_Great_Gatsby.jpg', 1, 'available', NOW(), NOW()),
+('To Kill a Mockingbird', 'Harper Lee', '9780061120084', 'A timeless novel about racial injustice and moral growth in the Deep South.', 249.99, 8, 'Classic', 'like-new', 'book_covers/To_Kill_a_Mockingbird.jpg', 1, 'available', NOW(), NOW()),
+('1984', 'George Orwell', '9780451524935', 'A dystopian vision of a totalitarian regime that controls every aspect of life.', 199.99, 4, 'Dystopian', 'very-good', 'book_covers/1984.jpg', 1, 'available', NOW(), NOW()),
+('Pride and Prejudice', 'Jane Austen', '9780141439518', 'A romantic classic exploring love, class, and pride in 19th century England.', 179.99, 6, 'Romance', 'good', 'book_covers/Pride_and_Prejudice.jpg', 1, 'available', NOW(), NOW()),
+('The Hobbit', 'J.R.R. Tolkien', '9780261103344', 'A fantasy adventure following Bilbo Baggins on a journey to reclaim treasure.', 349.99, 7, 'Fantasy', 'new', 'book_covers/The_Hobbit.jpg', 1, 'available', NOW(), NOW()),
+('Harry Potter and the Sorcerer''s Stone', 'J.K. Rowling', '9780590353427', 'The beginning of Harry Potter''s magical journey at Hogwarts.', 399.99, 10, 'Fantasy', 'new', 'book_covers/Harry_Potter_and_the_Sorcerers_Stone.jpg', 1, 'available', NOW(), NOW()),
+('The Catcher in the Rye', 'J.D. Salinger', '9780316769488', 'A story of teenage angst and alienation narrated by Holden Caulfield.', 229.99, 3, 'Fiction', 'very-good', 'book_covers/The_Catcher_in_the_Rye.jpg', 1, 'available', NOW(), NOW()),
+('Lord of the Flies', 'William Golding', '9780399501487', 'A group of boys stranded on an island descend into savagery.', 189.99, 9, 'Adventure', 'good', 'book_covers/Lord_of_the_Flies.jpg', 1, 'available', NOW(), NOW()),
+('The Alchemist', 'Paulo Coelho', '9780061122415', 'An inspiring tale about following your dreams and listening to your heart.', 259.99, 6, 'Philosophical', 'like-new', 'book_covers/The_Alchemist.jpg', 1, 'available', NOW(), NOW()),
+('Brave New World', 'Aldous Huxley', '9780060850524', 'A dystopian classic exploring the dangers of technological control and conformity.', 289.99, 2, 'Dystopian', 'new', 'book_covers/Brave_New_World.jpg', 1, 'available', NOW(), NOW()),
+/* New 5 Books */
+('The Lord of the Rings: The Fellowship of the Ring', 'J.R.R. Tolkien', '9780261102354', 'An epic fantasy adventure where Frodo begins his journey to destroy the One Ring.', 459.99, 5, 'Fantasy', 'new', 'book_covers/The_Lord_of_the_Rings_The_Fellowship_of_the_Ring.jpg', 1, 'available', NOW(), NOW()),
+('The Chronicles of Narnia: The Lion, the Witch and the Wardrobe', 'C.S. Lewis', '9780064471046', 'Four children discover a magical world ruled by a White Witch and fight alongside Aslan the lion.', 279.99, 6, 'Fantasy', 'like-new', 'book_covers/The_Chronicles_of_Narnia_The_Lion_the_Witch_and_the_Wardrobe.jpg', 1, 'available', NOW(), NOW()),
+('The Da Vinci Code', 'Dan Brown', '9780307474278', 'A thrilling mystery involving secret societies, hidden codes, and the works of Leonardo da Vinci.', 319.99, 8, 'Thriller', 'very-good', 'book_covers/The_Da_Vinci_Code.jpg', 1, 'available', NOW(), NOW()),
+('The Hunger Games', 'Suzanne Collins', '9780439023481', 'A dystopian future where teenagers must fight to the death in a televised competition.', 269.99, 7, 'Dystopian', 'new', 'book_covers/The_Hunger_Games.jpg', 1, 'available', NOW(), NOW()),
+('The Girl with the Dragon Tattoo', 'Stieg Larsson', '9780307949486', 'A gripping mystery featuring journalist Mikael Blomkvist and hacker Lisbeth Salander.', 299.99, 4, 'Mystery', 'good', 'book_covers/The_Girl_with_the_Dragon_Tattoo.jpg', 1, 'available', NOW(), NOW());
